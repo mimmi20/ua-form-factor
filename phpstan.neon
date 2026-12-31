@@ -121,9 +121,9 @@ parameters:
     laravelReturnType: false
     pathStrings: true
 
-  ignoreErrors:
-    -
-      identifier: shipmonk.deadEnumCase
+#  ignoreErrors:
+#    -
+#      identifier: shipmonk.deadEnumCase
 
 services:
   errorFormatter.sarif:
