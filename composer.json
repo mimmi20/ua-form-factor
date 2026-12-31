@@ -1,6 +1,6 @@
 {
-  "name": "mimmi20/template",
-  "description": "Provides a GitHub repository template for a PHP library, using GitHub actions.",
+  "name": "mimmi20/ua-form-factor",
+  "description": "a class collection for different bits values",
   "license": "MIT",
   "type": "library",
   "authors": [
@@ -11,45 +11,46 @@
     },
     {
       "name": "Contributors",
-      "homepage": "https://github.com/mimmi20/template/graphs/contributors"
+      "homepage": "https://github.com/mimmi20/ua-form-factor/graphs/contributors"
     }
   ],
-  "homepage": "https://github.com/mimmi20/template",
+  "homepage": "https://github.com/mimmi20/ua-form-factor",
   "support": {
-    "issues": "https://github.com/mimmi20/template/issues",
-    "source": "https://github.com/mimmi20/template"
+    "issues": "https://github.com/mimmi20/ua-form-factor/issues",
+    "source": "https://github.com/mimmi20/ua-form-factor"
   },
   "require": {
     "php": "~8.5.0 || ~8.6.0",
     "ext-mbstring": "*"
   },
   "require-dev": {
-    "ext-ctype": "*",
-    "ext-dom": "*",
-    "ext-simplexml": "*",
-    "ext-tokenizer": "*",
-    "ext-xml": "*",
-    "ext-xmlwriter": "*",
     "ergebnis/composer-normalize": "^2.59.0",
     "infection/infection": "^0.35.16",
     "jbelien/phpstan-sarif-formatter": "^1.2.0",
     "mimmi20/coding-standard": "^8.0.36",
-    "nikic/php-parser": "^5.10.0",
     "phpstan/extension-installer": "^1.4.4",
-    "phpstan/phpstan": "^2.4.0",
+    "phpstan/phpstan": "^2.4.1",
     "phpstan/phpstan-deprecation-rules": "^2.0.7",
     "phpstan/phpstan-phpunit": "^2.1.11",
-    "phpunit/phpunit": "^13.5.4",
-    "rector/rector": "^2.9.6",
+    "phpunit/phpunit": "^13.5.5",
+    "rector/rector": "^2.9.7",
     "shipmonk/composer-dependency-analyser": "^1.8.4",
-    "symfony/process": "^8.2.2",
-    "symplify/phpstan-rules": "^14.22.0",
-    "tomasvotruba/cognitive-complexity": "^1.3.0",
-    "tomasvotruba/type-coverage": "^2.5.1",
-    "tomasvotruba/unused-public": "^2.2.1"
+    "shipmonk/dead-code-detector": "^1.6.1",
+    "symplify/phpstan-rules": "^14.22.1",
+    "tomasvotruba/type-coverage": "^2.5.2"
   },
   "minimum-stability": "stable",
   "prefer-stable": true,
+  "autoload": {
+    "psr-4": {
+      "UaFormFactor\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "UaFormFactorTest\\": "tests/"
+    }
+  },
   "config": {
     "allow-plugins": {
       "dealerdirect/phpcodesniffer-composer-installer": true,

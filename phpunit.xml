@@ -1,5 +1,4 @@
 <?xml version="1.0" encoding="UTF-8"?>
-
 <phpunit
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xsi:noNamespaceSchemaLocation="vendor/phpunit/phpunit/phpunit.xsd"
@@ -14,23 +13,22 @@
     displayDetailsOnTestsThatTriggerNotices="true"
     displayDetailsOnTestsThatTriggerErrors="true"
     displayDetailsOnTestsThatTriggerDeprecations="true"
-    displayDetailsOnSkippedTests="true"
-    displayDetailsOnIncompleteTests="true"
-    failOnPhpunitDeprecation="true"
+    displayDetailsOnSkippedTests="false"
+    displayDetailsOnIncompleteTests="false"
+    failOnPhpunitDeprecation="false"
     failOnEmptyTestSuite="true"
     failOnIncomplete="true"
     failOnRisky="true"
-    failOnSkipped="true"
+    failOnSkipped="false"
     failOnDeprecation="true"
     failOnNotice="true"
     failOnWarning="true"
     bootstrap="vendor/autoload.php"
     enforceTimeLimit="false"
-    executionOrder="default"
     resolveDependencies="true"
+    requireCoverageMetadata="true"
     colors="true"
-    cacheDirectory="./.reports/.coverage-cache"
-    columns="117"
+    columns="121"
 >
     <php>
         <ini name="error_reporting" value="-1"/>
@@ -48,8 +46,8 @@
     </source>
 
     <testsuites>
-        <testsuite name="Template Test Suite">
-            <directory>tests/</directory>
+        <testsuite name="UnitTests">
+            <directory>tests/DetectorTest/</directory>
         </testsuite>
     </testsuites>
 

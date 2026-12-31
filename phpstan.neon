@@ -9,7 +9,6 @@ parameters:
 
   paths:
     - src
-    - tests
 
   scanFiles:
     - %currentWorkingDirectory%/vendor/autoload.php
@@ -84,21 +83,11 @@ parameters:
       missingCheckedExceptionInThrows: true
       tooWideThrowType: true
 
-  cognitive_complexity:
-    class: 1
-    function: 1
-
   type_coverage:
     return_type: 100
     param_type: 100
     property_type: 100
     constant_type: 100
-
-  unused_public:
-    methods: true
-    properties: true
-    constants: true
-    local_methods: true
 
   type_perfect:
     null_over_false: true
@@ -132,8 +121,9 @@ parameters:
     laravelReturnType: false
     pathStrings: true
 
-#  ignoreErrors:
-#    - '~MockObject~'
+  ignoreErrors:
+    -
+      identifier: shipmonk.deadEnumCase
 
 services:
   errorFormatter.sarif:
